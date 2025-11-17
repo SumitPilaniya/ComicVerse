@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="ComicVerse Hub - Your premier destination for digital comics from Marvel, DC, Image and more">
+    <title>ComicVerse Hub - Dynamic Online Comic Store</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="index.html" class="logo">
+                <span class="logo-comic">COMIC</span><span class="logo-verse">VERSE</span>
+            </a>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link active">Home</a></li>
+                <li><a href="browse.html" class="nav-link">Browse Comics</a></li>
+                <li><a href="cart.html" class="nav-link">
+                    Cart <span id="cart-count" class="cart-count">0</span>
+                </a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Carousel -->
+    <section class="hero-carousel">
+        <div class="carousel-container">
+            <div class="carousel-slide active" data-slide="0">
+                <div class="carousel-content">
+                    <h1 class="carousel-title">Amazing Spider-Man #1</h1>
+                    <p class="carousel-subtitle">The web-slinger returns in an all-new series!</p>
+                    <a href="comic-detail.html?id=001" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+            <div class="carousel-slide" data-slide="1">
+                <div class="carousel-content">
+                    <h1 class="carousel-title">Batman: Dark Knight</h1>
+                    <p class="carousel-subtitle">Gotham's protector faces his greatest challenge yet</p>
+                    <a href="comic-detail.html?id=002" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+            <div class="carousel-slide" data-slide="2">
+                <div class="carousel-content">
+                    <h1 class="carousel-title">Saga Volume 1</h1>
+                    <p class="carousel-subtitle">An epic space opera like no other</p>
+                    <a href="comic-detail.html?id=007" class="btn btn-primary">Read More</a>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-btn prev" aria-label="Previous slide">‹</button>
+        <button class="carousel-btn next" aria-label="Next slide">›</button>
+        <div class="carousel-dots"></div>
+    </section>
+
+    <!-- New Releases -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">New Releases</h2>
+            <div id="new-releases" class="comic-grid"></div>
+        </div>
+    </section>
+
+    <!-- Popular Series -->
+    <section class="section section-alt">
+        <div class="container">
+            <h2 class="section-title">Popular Series</h2>
+            <div id="popular-series" class="comic-grid"></div>
+        </div>
+    </section>
+
+    <!-- Publisher Spotlights -->
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Publisher Spotlights</h2>
+            <div class="publisher-grid">
+                <a href="browse.html?publisher=Marvel" class="publisher-card">
+                    <h3>Marvel</h3>
+                    <p>Explore the Marvel Universe</p>
+                </a>
+                <a href="browse.html?publisher=DC" class="publisher-card">
+                    <h3>DC Comics</h3>
+                    <p>Discover DC Heroes</p>
+                </a>
+                <a href="browse.html?publisher=Image" class="publisher-card">
+                    <h3>Image Comics</h3>
+                    <p>Independent Excellence</p>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>ComicVerse Hub</h3>
+                    <p>Your premier destination for digital comics</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="browse.html">Browse Comics</a></li>
+                        <li><a href="cart.html">Shopping Cart</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Publishers</h4>
+                    <ul>
+                        <li><a href="browse.html?publisher=Marvel">Marvel</a></li>
+                        <li><a href="browse.html?publisher=DC">DC Comics</a></li>
+                        <li><a href="browse.html?publisher=Image">Image Comics</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 ComicVerse Hub. Educational project - All comic characters and logos are property of their respective owners.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="comics-data.js"></script>
+    <script src="main.js"></script>
+</body>
+</html>
